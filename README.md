@@ -15,7 +15,7 @@ npx propy-skills
 npx propy-skills propy nui-propy-wind nui-propy-components --dir .cursor/skills
 
 # With the skills CLI
-npx skills add MujtabaBhatti09/propy-skill
+npx skills add MujtabaBhatti09/propy-skills
 ```
 
 Each propy npm package also ships its own `SKILL.md` (for example `node_modules/nui-propy-wind/SKILL.md`), so agents that read `node_modules` find it without installing anything.
