@@ -4,8 +4,8 @@
   "description": "Agent skills (SKILL.md) for the propy UI libraries: rn-propy-* for React Native and nui-propy-* for NitroUI. Drop into Claude Code, Cursor or any agent that reads SKILL.md.",
   "license": "MIT",
   "author": "Mujtaba Bhatti",
-  "repository": { "type": "git", "url": "git+https://github.com/MujtabaBhatti09/propy-skills.git" },
-  "homepage": "https://github.com/MujtabaBhatti09/propy-skills#readme",
+  "repository": { "type": "git", "url": "git+https://github.com/MujtabaBhatti09/propy-skill.git" },
+  "homepage": "https://github.com/MujtabaBhatti09/propy-skill#readme",
   "keywords": ["agent-skills", "skills", "claude-code", "skill-md", "ai-agents", "react-native", "nitro-ui", "propy", "tailwind"],
   "bin": { "propy-skills": "bin/install.js" },
   "files": ["skills", "bin", "README.md", "LICENSE"]
